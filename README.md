@@ -2,7 +2,7 @@
 
 Расширение позволяет выбрать локальную папку с изображениями на компьютере и в один клик копировать нужную картинку в буфер обмена для быстрой вставки (`Ctrl+V`) на любой сайт.
 
-<img width="327" height="426" alt="image" src="https://github.com/user-attachments/assets/faa9449e-b9ca-4e4a-a9d1-b4c33243e2cf" />
+<img width="329" height="425" alt="image" src="https://github.com/user-attachments/assets/5a839642-e400-400c-b1ec-bce9cdf6aef4" />
 
 
 ---
