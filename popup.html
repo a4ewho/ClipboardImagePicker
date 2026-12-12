@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span id="folderName" class="folder-name" title="Текущая папка">Папка не выбрана</span>
+    <button id="selectFolderBtn" class="btn">Выбрать папку</button>
+  </div>
+
+  <input type="text" id="searchInput" class="search" placeholder="Поиск по имени файла..." hidden>
+  
+  <div id="status" class="status">Нажмите «Выбрать папку», чтобы загрузить список.</div>
+  <ul id="fileList" class="file-list"></ul>
+
+  <script src="popup.js"></script>
+</body>
+</html>

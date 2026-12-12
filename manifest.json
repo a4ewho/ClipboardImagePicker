@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "ClipboardImagePicker",
+  "version": "1.0",
+  "description": "Выбор изображения из локальной папки и копирование в буфер обмена",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ClipboardImagePicker"
+  }
+}
